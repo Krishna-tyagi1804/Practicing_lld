@@ -1,9 +1,9 @@
-from Practicing_lld.logic.parking.parking_slot import parking_slot
+from logic.parking.parking_slot import parking_slot
 class parking_level:
     levelid : int
     avaliable_slots : list[parking_slot]
     
-    def __int__(self, id : int, slots : list[parking_slot]):
+    def __init__(self, id : int, slots : list[parking_slot]):
         self.levelid = id
         self.avaliable_slots = slots
     

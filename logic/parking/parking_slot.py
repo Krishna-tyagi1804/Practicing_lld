@@ -1,6 +1,6 @@
 class parking_slot:
     slot_id : int
-    vechile_type : str
+    vehicle_type : str
     is_occupied : bool
 
     def __init__(self, id : int, vechile : str):

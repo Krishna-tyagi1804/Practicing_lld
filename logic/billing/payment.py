@@ -7,7 +7,7 @@ class ticket:
     departure_time : datetime
     cost : float
     
-    def __int__(self, id : int):
+    def __init__(self, id : int):
         self.id = id
     
     def entry(self):
@@ -18,4 +18,3 @@ class ticket:
     
     def toat_cost(self, user_vehicle : vehicle) -> float:
         return user_vehicle.cost * (self.departure_time - self.arrival_time).total_seconds() / 3600
-    
